@@ -1,0 +1,8 @@
+{
+  "name": "preflight-agent",
+  "version": "1.0.0",
+  "description": "PreFlight agent: runs 6 API security tests locally and uploads the result",
+  "type": "module",
+  "main": "agent.js",
+  "license": "MIT"
+}

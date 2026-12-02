@@ -1,0 +1,13 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.DS_Store
+.env
+.env.*
+Dockerfile
+.dockerignore
+README.md
+Readme.Md
+test-target.js
+tester.js

@@ -1,0 +1,2 @@
+api_image = "saipeddi/preflight-api:1.0.0"
+ui_image  = "saipeddi/preflight-ui:1.0.0"
